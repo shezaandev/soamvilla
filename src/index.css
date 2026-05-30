@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Jost:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #F8F2E8;
+  --color-cream-deep: #EFE6D4;
+  --color-cream-card: #FDFAF4;
+  --color-amber: #C4811A;
+  --color-amber-hover: #E09B2A;
+  --color-amber-pale: #FAF0D8;
+  --color-teak: #6B4226;
+  --color-teak-mid: #9B6B42;
+  --color-teak-light: #C4956A;
+  --color-sage: #6B9080;
+  --color-sage-light: #EBF1EE;
+  --color-coral: #C8664A;
+  --color-ink: #1C1208;
+  --color-ink-mid: #3D2B1A;
+  --color-ink-muted: #7A6050;
+  --color-white: #FDFBF7;
+
+  --font-cormorant: "Cormorant Garamond", serif;
+  --font-playfair: "Playfair Display", serif;
+  --font-jost: "Jost", sans-serif;
+  --font-serif: Georgia, serif;
+  --font-serif-display: "Times New Roman", Times, serif;
+}
+
+.serif {
+  font-family: var(--font-serif);
+}
+
+.serif-display {
+  font-family: var(--font-serif-display);
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-jost);
+  font-weight: 300;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+::selection {
+  background-color: var(--color-amber-pale);
+  color: var(--color-teak);
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-amber);
+  border-radius: 3px;
+}
+
+img {
+  display: block;
+  width: 100%;
+}
+
+/* Hairline */
+.hairline {
+  width: 48px;
+  height: 1.5px;
+  background-color: var(--color-amber);
+  display: block;
+}
+
+/* Label Decor */
+.label-decor {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--color-amber);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.label-decor::before {
+  content: '';
+  width: 28px;
+  height: 1px;
+  background-color: var(--color-amber);
+  display: block;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 35s linear infinite;
+}
+
+/* Custom class for scroll snap hidden scrollbar */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}

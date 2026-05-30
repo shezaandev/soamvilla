@@ -1,0 +1,6 @@
+{
+  "name": "Soam Villa Lonavala",
+  "description": "A warm editorial luxury website for Soam Villa — a private 3BHK Balinese retreat with plunge pool, theatre room, and rooftop terrace in Lonavala.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
